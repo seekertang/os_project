@@ -1,0 +1,15 @@
+megs: 32
+romimage: file=/usr/local/share/bochs/BIOS-bochs-latest
+vgaromimage: file=/usr/local/share/bochs/VGABIOS-lgpl-latest.bin
+
+boot: disk
+
+ata0: enabled=1, ioaddr1=0x01f0, ioaddr2=0x03f0, irq=14
+ata0-master: type=disk, path="src/boot/scroll.img", mode=flat
+
+log: bochsout.txt
+
+mouse: enabled=0
+keyboard: keymap=/usr/local/share/bochs/keymaps/x11-pc-us.map
+clock: sync=realtime
+cpu: ips=1000000
